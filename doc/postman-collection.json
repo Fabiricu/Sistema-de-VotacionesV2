@@ -1,0 +1,89 @@
+{
+  "info": {
+    "name": "Sistema de Gestión de Votaciones",
+    "description": "Colección de Postman para la API de Votaciones",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Partidos Políticos",
+      "item": [
+        {
+          "name": "Listar Partidos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/partidos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "partidos"]
+            }
+          }
+        },
+        {
+          "name": "Crear Partido",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\\n  \\\"nombre\\\": \\\"Partido Democrático\\\",\\n  \\\"sigla\\\": \\\"PDEM\\\"\\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/partidos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "partidos"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Candidatos",
+      "item": [
+        {
+          "name": "Listar Candidatos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/candidatos",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "candidatos"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Votos",
+      "item": [
+        {
+          "name": "Estadísticas de Votos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/votos/estadisticas",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "votos", "estadisticas"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
